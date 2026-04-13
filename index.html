@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to Hangzhoun</title>
+	
+	<link rel="icon" type="image/png" href="logo.png">
+	
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            font-family: "Segoe UI", sans-serif;
+        }
+		
+        .landing {
+            height: 100%;
+            background: url('Hangzhou2.jpg') no-repeat center center/cover;
+            position: relative;
+        }
+
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.45);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            color: white;
+            text-align: center;
+
+            animation: fadeIn 2s ease;
+        }
+
+        h1 {
+            font-size: 64px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            padding: 14px 40px;
+            font-size: 18px;
+            color: white;
+            border: 2px solid white;
+            text-decoration: none;
+            border-radius: 30px;
+
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: white;
+            color: black;
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="landing">
+    <div class="overlay">
+        <h1>Hangzhou</h1>
+        <p> Hangzhou is one of the most beautiful cities in China,
+            famous for its natural scenery and rich cultural heritage.</p >
+
+        <a href="home.html" class="btn">Enter</a >
+    </div>
+</div>
+
+</body>
+</html>

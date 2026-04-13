@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    display: flex;
+}
+
+/* 左侧导航栏 */
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #2f4f4f;
+    padding-top: 30px;
+    position: fixed;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background-color: #3e6b6b;
+}
+
+/* 右侧内容 */
+.content {
+    margin-left: 200px;
+    width: 100%;
+}
+
+/* 顶部横幅 */
+.banner {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.banner h1 {
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    color: white;
+    font-size: 36px;
+}
+
+/* 内容区 */
+.section {
+    padding: 30px;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #2f4f4f;
+}
+
+.section {
+    border-bottom: 1px solid #ddd;
+}
+
+/* 卡片 */
+.card {
+    background: #fff;
+    margin: 20px 0;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 250px;
+    object-fit: cover;
+}
+
+.card-text {
+    padding: 15px;
+}
+
+.card-text h3 {
+    margin-top: 0;
+}
